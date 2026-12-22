@@ -1,3 +1,2 @@
 Hello from GitHub!
 Trigger test
-Trigger test2
