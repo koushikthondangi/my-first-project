@@ -1,1 +1,2 @@
-Hello from my local project
+Hello from GitHub!
+Trigger test
